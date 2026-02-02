@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PickBasicFormatterApi.Tests", "PickBasicFormatterApi.Tests.csproj", "{005FEB3D-A3A7-08D7-47E0-6F99A18DB4CF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{005FEB3D-A3A7-08D7-47E0-6F99A18DB4CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{005FEB3D-A3A7-08D7-47E0-6F99A18DB4CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{005FEB3D-A3A7-08D7-47E0-6F99A18DB4CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{005FEB3D-A3A7-08D7-47E0-6F99A18DB4CF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {603D503D-AA6B-4B99-BA6B-42F12C7B48E6}
+	EndGlobalSection
+EndGlobal

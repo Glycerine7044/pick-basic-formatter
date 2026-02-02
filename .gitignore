@@ -1,0 +1,46 @@
+# Build outputs
+**/bin/
+**/obj/
+**/out/
+
+# Visual Studio
+**/.vs/
+**/.vscode/
+**/*.user
+**/*.suo
+**/*.userosscache
+**/*.sln.docstates
+
+# Rider/JetBrains
+**/.idea/
+
+# Test results
+**/TestResults/
+**/*.trx
+
+# NuGet
+**/packages/
+**/*.nupkg
+**/project.lock.json
+
+# Diagnostics and logs
+**/*.log
+**/*.pidb
+**/*.svclog
+**/*.pdb
+
+# OS artifacts
+**/Thumbs.db
+**/Desktop.ini
+
+# Local tooling
+**/.dotnet/
+**/tools/
+
+# Accidental nested git directories
+**/.git/
+
+# Local sample data files
+/correct_format.bas
+/unformatted.bas
+/output.bas
